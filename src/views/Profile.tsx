@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { MOCK_USER, MOCK_CLUBS } from '../data/mockData';
-import { Settings, Edit3, Briefcase, Mail, Heart, Building2 } from 'lucide-react';
+import { Settings, Edit3, Briefcase, Mail, Building2 } from 'lucide-react';
 
 const Profile = () => {
     const joinedClubs = MOCK_CLUBS.filter(club => MOCK_USER.clubs.includes(club.id));
